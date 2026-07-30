@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Viraj Rathod | Personal Profile</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#080b14;color:#eef2ff;line-height:1.6}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 15% 10%,#4149a640,transparent 28%),radial-gradient(circle at 85% 20%,#00bfd430,transparent 28%),linear-gradient(135deg,#080b14,#0d1220)}
+nav{position:sticky;top:0;z-index:10;padding:16px 7%;display:flex;justify-content:space-between;align-items:center;background:#080b14cc;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff14}
+.logo{font-size:24px;font-weight:800}.logo span{color:#7c83ff}nav ul{display:flex;gap:25px;list-style:none;margin:0}nav a{color:#aeb6cc;text-decoration:none;font-size:14px;font-weight:700}nav a:hover{color:white}
+.container{width:min(1100px,90%);margin:auto}.hero{min-height:86vh;display:grid;grid-template-columns:1.25fr .75fr;gap:55px;align-items:center;padding:70px 0}
+.badge{display:inline-block;padding:7px 13px;border:1px solid #7c83ff55;border-radius:99px;color:#aeb3ff;background:#7c83ff12;font-size:12px;font-weight:700}
+h1{font-size:clamp(45px,7vw,80px);line-height:.98;letter-spacing:-4px;margin:20px 0}.gradient{background:linear-gradient(90deg,#fff,#a8b0ff,#65e6ff);-webkit-background-clip:text;color:transparent}
+.hero p{color:#aab2c8;font-size:18px;max-width:650px}.buttons{display:flex;gap:12px;margin-top:25px}.btn{padding:12px 19px;border-radius:12px;text-decoration:none;font-weight:700;font-size:14px}.primary{background:white;color:#080b14}.secondary{border:1px solid #30374d;color:#eaf0ff}
+.profile-card,.card{background:#ffffff09;border:1px solid #ffffff12;border-radius:24px}.profile-card{text-align:center;padding:32px;box-shadow:0 30px 80px #00000055}
+.avatar{width:150px;height:150px;margin:auto auto 20px;border-radius:50%;display:grid;place-items:center;font-size:52px;font-weight:800;background:linear-gradient(135deg,#626cff,#18c9e8);box-shadow:0 0 60px #5b67ff55}
+.profile-card h2{margin:5px 0;font-size:27px}.muted{color:#9aa4bd}.status{margin-top:14px;color:#aab2c8;font-size:13px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#55e6a5;margin-right:6px}
+section{padding:85px 0}.kicker{color:#7f88ff;font-size:12px;text-transform:uppercase;letter-spacing:2px;font-weight:800}.section-heading{font-size:40px;letter-spacing:-1px;margin:5px 0 30px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.card{padding:28px}.card h3{margin-top:0}.card p{color:#aab2c8}
+table{width:100%;border-collapse:collapse}th,td{padding:16px;text-align:left;border-bottom:1px solid #252b3d}th{color:#aeb6ff;background:#171c2b;font-size:12px;text-transform:uppercase}td{background:#ffffff06}
+.skills{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}.skills li{padding:10px 14px;border-radius:12px;background:#151a29;border:1px solid #2a3147;color:#dce2f2;font-size:14px}
+.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.contact a{color:#eef2ff;word-break:break-word}.contact .card{min-height:120px}
+footer{text-align:center;padding:35px;color:#707a95;border-top:1px solid #ffffff0f;font-size:13px}
+@media(max-width:800px){nav ul{display:none}.hero{grid-template-columns:1fr;padding-top:55px}.grid,.contact{grid-template-columns:1fr}section{padding:60px 0}h1{letter-spacing:-2px}table{font-size:13px}}
+
+/* Mobile-first compatibility improvements */
+html, body { width:100%; max-width:100%; overflow-x:hidden; }
+img { max-width:100%; height:auto; }
+a, button { -webkit-tap-highlight-color:transparent; }
+@media (max-width: 600px) {
+  nav { padding:12px 5%; min-height:58px; }
+  .logo { font-size:20px; }
+  nav ul { display:none; }
+
+  .container { width:92%; max-width:100%; }
+  .hero {
+    min-height:auto;
+    display:flex;
+    flex-direction:column;
+    gap:35px;
+    align-items:stretch;
+    padding:55px 0 45px;
+  }
+  .hero > div:first-child { width:100%; }
+  .badge { font-size:10px; padding:6px 10px; }
+  h1 {
+    font-size:clamp(42px, 14vw, 62px);
+    line-height:1;
+    letter-spacing:-2.5px;
+    margin:17px 0;
+    overflow-wrap:anywhere;
+  }
+  .hero p { font-size:16px; margin:18px 0; }
+  .buttons { flex-direction:column; width:100%; }
+  .btn { width:100%; text-align:center; padding:14px 18px; }
+
+  .profile-card {
+    width:100%;
+    padding:26px 18px;
+    border-radius:20px;
+  }
+  .avatar { width:120px; height:120px; font-size:42px; }
+  .profile-card h2 { font-size:24px; }
+
+  section { padding:55px 0; }
+  .section-heading { font-size:32px; margin-bottom:22px; }
+  .grid, .contact { grid-template-columns:1fr; gap:14px; }
+  .card { padding:21px; border-radius:18px; }
+  .card h3 { font-size:18px; }
+
+  /* Prevent education table from breaking the page */
+  #education .card {
+    padding:0;
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+  }
+  #education table {
+    min-width:650px;
+    font-size:12px;
+  }
+  #education th, #education td { padding:12px 10px; white-space:nowrap; }
+
+  .skills { gap:8px; }
+  .skills li { padding:9px 11px; font-size:13px; }
+
+  .contact .card { min-height:auto; }
+  .contact a { font-size:14px; }
+
+  footer { padding:25px 15px; font-size:12px; }
+}
+
+@media (max-width: 380px) {
+  .container { width:94%; }
+  h1 { font-size:40px; }
+  .section-heading { font-size:29px; }
+  .profile-card { padding:22px 14px; }
+}
+
+</style>
+</head>
+<body>
+<nav><div class="logo">VR<span>.</span></div><ul><li><a href="#about">About</a></li><li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<main class="container">
+<section class="hero">
+<div><span class="badge">PERSONAL PROFILE • B.VOC IT</span><h1>Hello, I'm <span class="gradient">Viraj Rathod.</span></h1><p>A B.Voc IT student interested in technology, creative design, video editing and building digital experiences.</p><div class="buttons"><a class="btn primary" href="#contact">Contact Me</a><a class="btn secondary" href="#skills">View Skills</a></div></div>
+<div class="profile-card"><div class="avatar">VR</div><h2>Viraj Rathod</h2><div class="muted">B.Voc Information Technology</div><div class="status"><span class="dot"></span>Student • Learning & Creating</div></div>
+</section>
+<section id="about"><div class="kicker">01 — About</div><h2 class="section-heading">About Me</h2><div class="grid"><div class="card"><h3>Who I Am</h3><p>I am Viraj Umeshbhai Rathod, a B.Voc IT student at Noble University. I enjoy combining technology with creative work and continuously improving my digital skills.</p></div><div class="card"><h3>My Interests</h3><p>AI/ML, cybersecurity, data science, UI/UX design, video editing and graphic designing.</p></div></div></section>
+<section id="education"><div class="kicker">02 — Education</div><h2 class="section-heading">Academic Journey</h2><div class="card"><table><tr><th>Qualification</th><th>Institute</th><th>Board / University</th><th>Result</th></tr><tr><td>Class 10</td><td>Aditya School, Manavadar</td><td>GSEB</td><td>82% • 2024</td></tr><tr><td>Class 12</td><td>Aditya School, Manavadar</td><td>GSEB</td><td>69% • 2026</td></tr><tr><td>B.Voc IT</td><td>Noble University</td><td>University</td><td>Semester 1</td></tr></table></div></section>
+<section id="skills"><div class="kicker">03 — Technical Skills</div><h2 class="section-heading">What I Can Do</h2><div class="card"><ul class="skills"><li>HTML</li><li>Video Editing</li><li>Alight Motion</li><li>CapCut</li><li>Photo Editing</li><li>Lightroom</li><li>Graphic Design</li><li>Canva</li><li>MS Word</li><li>MS Excel</li></ul></div></section>
+<section id="contact"><div class="kicker">04 — Contact</div><h2 class="section-heading">Let's Connect</h2><div class="contact"><div class="card"><h3>Email</h3><a href="mailto:virajrathod356@gmail.com">virajrathod356@gmail.com</a></div><div class="card"><h3>Phone</h3><a href="tel:9316620427">+91 93166 20427</a></div><div class="card"><h3>Location</h3><p>Sheradi, Manavadar, Junagadh, Gujarat</p></div></div></section>
+</main><footer>© 2026 Viraj Rathod • Personal Profile Web Page</footer>
+</body></html>
